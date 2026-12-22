@@ -1,0 +1,28 @@
+#about { padding-block: clamp(42px, 5vw, 80px); }
+#about p.summary { max-width: 67ch; margin-top: 22px; }
+#projects { border-block: 1px solid var(--rule); padding-block: 12px; flex-wrap: wrap; justify-content: space-between; }
+.case { align-items: start; margin-block: clamp(42px, 5vw, 80px); }
+.case h2 { font-size: clamp(36px, 3.3vw, 52px); margin: 20px 0 12px; }
+.case figure { align-self: center; }
+.case img { border: 1px solid var(--hairline); }
+.case a { display: block; }
+.case a .link { margin-top: 8px; }
+.case a:is(:hover, :focus-visible) .link::after { transform: rotate(-45deg) translateX(3px); }
+.case details { border-bottom: 1px solid var(--hairline); }
+.case details:first-of-type { margin-top: 18px; border-top: 1px solid var(--hairline); }
+.case details + a.link { display: inline-flex; margin-top: 16px; }
+ol { padding: 0 0 22px 1.4em; list-style: decimal; color: var(--body); }
+li + li { margin-top: 10px; }
+li::marker { color: var(--forest); font-weight: 600; }
+dialog { background: var(--paper); border: none; max-width: 95vw; max-height: 96dvh; padding: 14px; }
+dialog::backdrop { background: #19231fe6; }
+dialog img { max-height: 80dvh; object-fit: contain; }
+dialog button { cursor: pointer; border: none; font-family: inherit; padding: 10px 16px; margin-bottom: 12px; }
+body:has(dialog[open]) { overflow: hidden; }
+@media (max-width: 740px) {
+  #projects { align-items: start; flex-direction: column; gap: 0; }
+  #projects a { width: 100%; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .case a:is(:hover, :focus-visible) .link::after { transform: rotate(-45deg); }
+}

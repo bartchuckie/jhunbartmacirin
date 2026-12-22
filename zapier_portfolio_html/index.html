@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zapier automation samples | Jhun Bart Macirin</title>
+  <meta name="description" content="Three sample Zapier workflows with setup screenshots, operating procedures and troubleshooting notes.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="mast wrap">
+    <a class="name" href="../jbmacs.html" aria-label="Jhun Bart Macirin home">
+      <picture aria-hidden="true">
+        <source type="image/svg+xml" srcset="../assets/jb-logo.svg">
+        <img src="../assets/jb-logo.png" alt="" width="36" height="25">
+      </picture>Jhun Bart Macirin
+    </a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="../jbmacs.html">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <p class="kicker">Virtual assistance</p>
+      <h1>From a form to <em>follow-up.</em></h1>
+      <p class="summary">I built three sample Zapier workflows for inquiries, task requests and onboarding. Each starts with Google Forms and includes a procedure for checking the result.</p>
+    </section>
+    <nav id="projects" aria-label="Jump to a project">
+      <a class="link down" href="#client-inquiry">Client inquiries</a>
+      <a class="link down" href="#task-request">Task requests</a>
+      <a class="link down" href="#client-onboarding">Client onboarding</a>
+    </nav>
+    <article class="case" id="client-inquiry">
+      <div>
+        <span class="number" aria-hidden="true">01</span>
+        <h2>Client inquiry automation</h2>
+        <p>I connected an inquiry form to Google Sheets so each submission has a row to track. Two Gmail steps send a confirmation to the sender and an alert to the team.</p>
+        <details open>
+          <summary>Operating procedure</summary>
+          <ol>
+            <li>Submit the inquiry form and check that Zapier detects the response.</li>
+            <li>Compare the new tracker row with the submitted details.</li>
+            <li>Check the confirmation and the internal notification. Follow up and update the status in the sheet.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Troubleshooting</summary>
+          <p>Check the Zapier task history and the Google Forms and Sheets connections. If delivery failed, reconnect Gmail and retest each step with a new response.</p>
+        </details>
+      </div>
+      <figure>
+        <a href="images/proj%201.3.png">
+          <img width="1161" height="847" src="images/proj%201.3.png" alt="Zapier maps a Google Sheets row to a personalized Gmail inquiry confirmation">
+          <span class="link out">Enlarge the confirmation setup</span>
+        </a>
+      </figure>
+    </article>
+    <article class="case" id="task-request">
+      <div>
+        <span class="number" aria-hidden="true">02</span>
+        <h2>Task request automation</h2>
+        <p>I mapped a task request to a Google Sheets row and a Trello card. The card takes its title and description from the form. Gmail notifies the assignee.</p>
+        <details open>
+          <summary>Operating procedure</summary>
+          <ol>
+            <li>Submit a task with an assignee and check the tracker row.</li>
+            <li>Open the Trello list and compare the new card with the request.</li>
+            <li>Confirm the assigned person received the email and can update the task status.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Troubleshooting</summary>
+          <p>Verify the Trello connection, destination board and list. Check the assignee’s email address before retesting with a sample task.</p>
+        </details>
+      </div>
+      <figure>
+        <a href="images/proj%202.2.png">
+          <img width="1192" height="852" loading="lazy" src="images/proj%202.2.png" alt="Trello card action in Zapier with title and description fields from Google Forms">
+          <span class="link out">Enlarge the Trello setup</span>
+        </a>
+      </figure>
+    </article>
+    <article class="case" id="client-onboarding">
+      <div>
+        <span class="number" aria-hidden="true">03</span>
+        <h2>Client onboarding automation</h2>
+        <p>I connected an onboarding form to a tracker, a Google Drive folder and two emails. A new client receives a welcome message and the team gets a notification.</p>
+        <details open>
+          <summary>Operating procedure</summary>
+          <ol>
+            <li>Submit the form and check the new Google Sheets entry.</li>
+            <li>Find the new folder in Google Drive. Check that its name matches the submission.</li>
+            <li>Verify both emails, review the tracker and prepare the next steps.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Troubleshooting</summary>
+          <p>Confirm access to the destination folder and compare the tracker columns with the form fields. Reconnect Drive or Gmail if its action fails.</p>
+        </details>
+        <a class="link out" href="images/Proj%203.1.1.png">View the five steps in Zapier</a>
+      </div>
+      <figure>
+        <a href="images/Proj%203.1.png">
+          <img width="1190" height="862" loading="lazy" src="images/Proj%203.1.png" alt="Welcome email template with client and company fields after the Drive folder step">
+          <span class="link out">Enlarge the welcome email setup</span>
+        </a>
+      </figure>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <a class="email link out" href="mailto:jhunbartm@gmail.com">jhunbartm@gmail.com</a>
+      <div class="footlinks">
+        <a class="link" href="../jbmacs.html#operations">Return to virtual assistance</a>
+        <a class="link up" href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-label="Automation screenshot">
+    <form method="dialog"><button type="submit" class="button">Close preview</button></form>
+    <img src="images/proj%201.3.png" alt="">
+  </dialog>
+</body>
+</html>

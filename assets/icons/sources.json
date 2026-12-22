@@ -1,0 +1,247 @@
+[
+  {
+    "title": "Airtable",
+    "slug": "airtable",
+    "hex": "18BFFF",
+    "source": "https://airtable.com/newsroom"
+  },
+  {
+    "title": "Asana",
+    "slug": "asana",
+    "hex": "F06A6A",
+    "source": "https://asana.com/brand",
+    "guidelines": "https://asana.com/brand"
+  },
+  {
+    "title": "Behance",
+    "slug": "behance",
+    "hex": "1769FF",
+    "source": "https://www.behance.net"
+  },
+  {
+    "title": "Cisco",
+    "slug": "cisco",
+    "hex": "1BA0D7",
+    "source": "https://www.cisco.com"
+  },
+  {
+    "title": "Claude",
+    "slug": "claude",
+    "hex": "D97757",
+    "source": "https://claude.ai"
+  },
+  {
+    "title": "ClickUp",
+    "slug": "clickup",
+    "hex": "7B68EE",
+    "source": "https://clickup.com/brand"
+  },
+  {
+    "title": "CSS",
+    "slug": "css",
+    "hex": "663399",
+    "source": "https://github.com/CSS-Next/logo.css/blob/bacc20878227204b283c68a6b935f8279e06b0cd/css.svg",
+    "guidelines": "https://github.com/CSS-Next/logo.css"
+  },
+  {
+    "title": "Docker",
+    "slug": "docker",
+    "hex": "6172FF",
+    "source": "https://www.docker.com/company/newsroom/media-resources/",
+    "guidelines": "https://www.docker.com/company/newsroom/media-resources/"
+  },
+  {
+    "title": "Elementor",
+    "slug": "elementor",
+    "hex": "92003B",
+    "source": "https://elementor.com/logos/",
+    "guidelines": "https://elementor.com/logos/"
+  },
+  {
+    "title": "Git",
+    "slug": "git",
+    "hex": "F03C2E",
+    "source": "https://git-scm.com/community/logos",
+    "license": {
+      "type": "CC-BY-3.0"
+    }
+  },
+  {
+    "title": "GitHub",
+    "slug": "github",
+    "hex": "181717",
+    "source": "https://github.com/logos",
+    "guidelines": "https://github.com/logos"
+  },
+  {
+    "title": "Gmail",
+    "slug": "gmail",
+    "hex": "EA4335",
+    "source": "https://fonts.gstatic.com/s/i/productlogos/gmail_2020q4/v8/192px.svg"
+  },
+  {
+    "title": "Google",
+    "slug": "google",
+    "hex": "4285F4",
+    "source": "https://partnermarketinghub.withgoogle.com",
+    "guidelines": "https://about.google/brand-resource-center/brand-elements/",
+    "aliases": {
+      "loc": {
+        "ko-KR": "\uad6c\uae00"
+      }
+    }
+  },
+  {
+    "title": "Google Drive",
+    "slug": "googledrive",
+    "hex": "4285F4",
+    "source": "https://developers.google.com/drive/web/branding"
+  },
+  {
+    "title": "Google Forms",
+    "slug": "googleforms",
+    "hex": "7248B9",
+    "source": "https://about.google/products/#all-products"
+  },
+  {
+    "title": "Google Sheets",
+    "slug": "googlesheets",
+    "hex": "34A853",
+    "source": "https://sheets.google.com"
+  },
+  {
+    "title": "HTML5",
+    "slug": "html5",
+    "hex": "E34F26",
+    "source": "https://www.w3.org/html/logo/"
+  },
+  {
+    "title": "HubSpot",
+    "slug": "hubspot",
+    "hex": "FF7A59",
+    "source": "https://www.hubspot.com/style-guide",
+    "guidelines": "https://www.hubspot.com/style-guide"
+  },
+  {
+    "title": "Inertia",
+    "slug": "inertia",
+    "hex": "9553E9",
+    "source": "https://inertiajs.com"
+  },
+  {
+    "title": "Laravel",
+    "slug": "laravel",
+    "hex": "FF2D20",
+    "source": "https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211"
+  },
+  {
+    "title": "Looker",
+    "slug": "looker",
+    "hex": "4285F4",
+    "source": "https://looker.com"
+  },
+  {
+    "title": "Make",
+    "slug": "make",
+    "hex": "6D00CC",
+    "source": "https://www.make.com/en/press",
+    "guidelines": "https://www.make.com/en/press"
+  },
+  {
+    "title": "MariaDB",
+    "slug": "mariadb",
+    "hex": "003545",
+    "source": "https://mariadb.com/about-us/logos/",
+    "guidelines": "https://mariadb.com/about-us/logos/"
+  },
+  {
+    "title": "Meta",
+    "slug": "meta",
+    "hex": "0467DF",
+    "source": "https://www.meta.com",
+    "guidelines": "https://www.facebook.com/brand/resources/meta/company-brand"
+  },
+  {
+    "title": "MySQL",
+    "slug": "mysql",
+    "hex": "4479A1",
+    "source": "https://www.mysql.com/about/legal/logos.html",
+    "guidelines": "https://www.mysql.com/about/legal/logos.html"
+  },
+  {
+    "title": "NumPy",
+    "slug": "numpy",
+    "hex": "013243",
+    "source": "https://numpy.org/press-kit/",
+    "guidelines": "https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md"
+  },
+  {
+    "title": "pandas",
+    "slug": "pandas",
+    "hex": "150458",
+    "source": "https://pandas.pydata.org/about/citing.html",
+    "guidelines": "https://pandas.pydata.org/about/citing.html"
+  },
+  {
+    "title": "PHP",
+    "slug": "php",
+    "hex": "777BB4",
+    "source": "https://php.net/download-logos.php",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "title": "phpMyAdmin",
+    "slug": "phpmyadmin",
+    "hex": "6C78AF",
+    "source": "https://github.com/phpmyadmin/data/blob/b7d3bdb9bb973beff4726541b87d3a4c8a950b4b/brand/phpMyAdmin-Logo-Symbol.svg"
+  },
+  {
+    "title": "Python",
+    "slug": "python",
+    "hex": "3776AB",
+    "source": "https://www.python.org/community/logos/",
+    "guidelines": "https://www.python.org/community/logos/"
+  },
+  {
+    "title": "Shopify",
+    "slug": "shopify",
+    "hex": "7AB55C",
+    "source": "https://www.shopify.com/brand-assets",
+    "guidelines": "https://www.shopify.com/brand-assets"
+  },
+  {
+    "title": "Trello",
+    "slug": "trello",
+    "hex": "0052CC",
+    "source": "https://atlassian.design/resources/logo-library",
+    "guidelines": "https://atlassian.design/foundations/logos"
+  },
+  {
+    "title": "Wireshark",
+    "slug": "wireshark",
+    "hex": "1679A7",
+    "source": "https://gitlab.com/wanduow/wireshark/-/blob/cd5539b0f76975474869984a9d2f0fce29d5c21e/image/wsicon.svg"
+  },
+  {
+    "title": "WordPress",
+    "slug": "wordpress",
+    "hex": "21759B",
+    "source": "https://wordpress.org/about/logos",
+    "guidelines": "https://wordpressfoundation.org/trademark-policy"
+  },
+  {
+    "title": "XAMPP",
+    "slug": "xampp",
+    "hex": "FB7A24",
+    "source": "https://apachefriends.org"
+  },
+  {
+    "title": "Zapier",
+    "slug": "zapier",
+    "hex": "FF4F00",
+    "source": "https://www.figma.com/file/NQFxTCE5pGR3dHZt0DkOyy/Zapier-Brand-Guidelines-%5BExternal%5D?type=design&node-id=101-9701&mode=design",
+    "guidelines": "https://www.figma.com/file/NQFxTCE5pGR3dHZt0DkOyy/Zapier-Brand-Guidelines-%5BExternal%5D?type=design&node-id=101-9701&mode=design"
+  }
+]

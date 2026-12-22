@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 78" role="img" aria-labelledby="title">
+  <title id="title">JB</title>
+  <g fill="#18563F">
+    <path d="M19 2H50V55C50 68 40 76 27 76C11 76 2 65 2 50V46H21V51C21 57 24 60 28 60S34 57 34 51V16H19Z"/>
+    <path fill-rule="evenodd" d="M53 2H86C99 2 106 10 106 21C106 28 103 33 97 36C105 39 110 45 110 54C110 67 101 75 87 75H53ZM68 16V30H80C86 30 89 27 89 23S86 16 80 16ZM68 44V61H82C88 61 92 58 92 52C92 47 88 44 82 44Z"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 -18 36 36" fill="#18563F">
+  <path id="pair" d="M-2.6-17h5.2L1.6-4H-1.6zM-2.6 17h5.2L1.6 4H-1.6z"/>
+  <use href="#pair" transform="rotate(30)"/>
+  <use href="#pair" transform="rotate(60)"/>
+  <use href="#pair" transform="rotate(90)"/>
+  <use href="#pair" transform="rotate(120)"/>
+  <use href="#pair" transform="rotate(150)"/>
+</svg>
